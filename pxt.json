@@ -1,0 +1,36 @@
+{
+    "name": "steam-arcade",
+    "version": "0.1.0",
+    "description": "STEAM Arcade: a 2D game engine (sprites, scenes, tilemaps, score, 4-channel sound, sensor control) for micro:bit V2 + MakeCode Arcade display shields",
+    "dependencies": {
+        "core": "*",
+        "microphone": "*",
+        "display-shield": "github:microbit-apps/display-shield#v1.1.5"
+    },
+    "files": [
+        "README.md",
+        "enums.ts",
+        "engine.ts",
+        "sprite.ts",
+        "sprites.ts",
+        "scene.ts",
+        "tilemap.ts",
+        "controller.ts",
+        "info.ts",
+        "arcade.ts",
+        "sound.ts",
+        "steam.ts",
+        "art.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "supportedTargets": [
+        "microbit"
+    ],
+    "disablesVariants": [
+        "mbdal"
+    ],
+    "preferredEditor": "blocksprj",
+    "public": true
+}
